@@ -1,0 +1,10 @@
+const canvas = document.getElementById("canvas");
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+const context = canvas.getContext("2d");
+context.beginPath();
+context.arc(200, 350, 60, 0, Math.PI * 2);
+context.strokeStyle = "red";
+context.lineWidth = 5;
+context.fill();
+context.stroke();
